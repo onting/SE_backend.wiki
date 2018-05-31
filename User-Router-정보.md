@@ -7,8 +7,10 @@
     {    
         _id: 고유 값,   
          email: String,    
-         nickname: String,    
-         address : String,    
+         nickname: String,  
+         post_code: Number,  
+         address : String, 
+         address_detail: String,
          phone: String,    
          role: String, default:'user'       
     }  
@@ -24,8 +26,10 @@
      {   
          _id: 고유 값,   
          email: String,   
-         nickname: String,   
-         address : String,   
+         nickname: String, 
+         post_code: Number,  
+         address : String, 
+         address_detail: String,
          phone: String,   
          role: String, default:'user'   
       }
@@ -47,7 +51,9 @@
        _id: 고유 값,   
        email: String,   
        nickname: String,   
-       address : String,   
+       post_code: Number,
+       address : String, 
+       address_detail: String,  
        phone: String,   
        role: String, default:'user'   
    }   
@@ -66,7 +72,9 @@
        email: String,   
        password: String,   
        nickname: String,   
-       address : String,   
+       post_code: Number,
+       address : String, 
+       address_detail: String,  
        phone: String,   
     }   
     ```
